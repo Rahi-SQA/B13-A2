@@ -49,28 +49,29 @@
 </nav>
 <section
   class="relative min-h-screen flex items-center justify-center bg-cover bg-center px-6"
-  style="background-image: url('./assets/hero-bg.png"
+  style="background-image: url('./assets/hero-bg.png');"
 >
-  <!-- Dark Overlay -->
+  <!-- Overlay -->
   <div class="absolute inset-0 bg-[#12001d]/70"></div>
 
   <!-- Content -->
   <div class="relative z-10 max-w-4xl text-center text-white">
 
-    <!-- Podcast Circle with Microphone -->
+    <!-- Circle + Mic -->
     <div class="relative mx-auto mb-10 w-48 h-48 sm:w-64 sm:h-64 md:w-72 md:h-72">
 
-      <!-- Gradient Circle -->
-      <div
-        class="w-full h-full rounded-full bg-gradient-to-br from-pink-500 via-purple-500 to-yellow-400 shadow-[0_0_60px_rgba(236,72,153,0.6)]"
-        style="background-image: url('./assets/hero-circle.png')"
-      ></div>
+      <!-- Circle Image -->
+      <img
+        src="./assets/hero-circle.png"
+        alt="Podcast Circle"
+        class="w-full h-full object-contain"
+      />
 
-      <!-- Microphone Icon -->
+      <!-- Microphone Image -->
       <img
         src="./assets/microphone.png"
         alt="Microphone"
-        class="absolute inset-0 m-auto w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28"
+        class="absolute inset-0 m-auto w-20 sm:w-24 md:w-28"
       />
 
       <!-- NEW Badge -->
@@ -92,20 +93,193 @@
     </p>
 
     <!-- CTA Buttons -->
-    <div class="flex flex-col sm:flex-row justify-center gap-4">
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+
+      <!-- Spotify Button -->
       <button
-        class="flex items-center justify-center gap-2 bg-gradient-to-r from-pink-500 to-yellow-400 px-6 py-3 rounded-full font-semibold hover:opacity-90 transition"
+        class="flex items-center gap-3 bg-gradient-to-r from-pink-500 to-yellow-400 px-6 py-3 rounded-full font-semibold hover:opacity-90 transition"
       >
-        🎧 Listen On Spotify
+        <img src="./assets/spotify.png" alt="Spotify" class="w-5 h-5" />
+        Listen On Spotify
       </button>
 
+      <!-- Subscribe Button -->
       <button
-        class="flex items-center justify-center gap-2 border border-green-400 text-green-400 px-6 py-3 rounded-full font-semibold hover:bg-green-400 hover:text-black transition"
+        class="flex items-center gap-3 border border-green-400 text-green-400 px-6 py-3 rounded-full font-semibold hover:bg-green-400 hover:text-black transition"
       >
-        ✉ Subscribe
+        <img src="./assets/message.png" alt="Subscribe" class="w-5 h-5" />
+        Subscribe
       </button>
     </div>
   </div>
 </section>
+<section class="w-full bg-[#12001d] px-6 py-20">
+  <div class="max-w-6xl mx-auto text-center text-white">
+
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+      About The Podcast
+    </h2>
+
+    <!-- Description -->
+    <div class="max-w-3xl mx-auto text-gray-300 space-y-4 text-sm md:text-base">
+      <p>
+        TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.
+      </p>
+      <p>
+        We break down complex topics into digestible insights, explore productivity strategies that actually work,
+        and share stories of personal growth from industry leaders.
+      </p>
+      <p>
+        Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+      </p>
+    </div>
+
+    <!-- Divider -->
+    <div class="w-full h-px bg-white/10 my-16"></div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-6">
+
+      <!-- Stat Item -->
+      <div>
+        <h3 class="text-4xl font-bold text-green-400 mb-2">
+          150K+
+        </h3>
+        <p class="text-xs tracking-widest text-gray-400 uppercase">
+          Monthly Listeners
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-4xl font-bold text-green-400 mb-2">
+          200+
+        </h3>
+        <p class="text-xs tracking-widest text-gray-400 uppercase">
+          Episodes Published
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-4xl font-bold text-green-400 mb-2">
+          4.9★
+        </h3>
+        <p class="text-xs tracking-widest text-gray-400 uppercase">
+          Average Rating
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-4xl font-bold text-green-400 mb-2">
+          50+
+        </h3>
+        <p class="text-xs tracking-widest text-gray-400 uppercase">
+          Industry Experts
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="bg-[#351165] py-16 px-4">
+  <div class="max-w-7xl mx-auto">
+
+    <h2 class="text-center text-white text-3xl md:text-4xl font-bold mb-12">
+      Why Choose TechWave
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-[#2a0f4d] rounded-2xl p-6 text-white lg:row-span-2">
+        <div class="w-12 h-12 rounded-xl bg-[#3b1a6b] flex items-center justify-center mb-5">
+          <img
+            src="./assets/headphone.png"
+            alt="Premium Audio"
+            class="w-6 h-6"
+          />
+        </div>
+
+        <h3 class="text-xl font-semibold mb-3">
+          Premium Audio Quality
+        </h3>
+        <p class="text-sm text-gray-300 leading-relaxed">
+          Experience crystal-clear sound with professional-grade recording
+          equipment and expert audio engineering. Every episode is mastered
+          for optimal listening across all devices and platforms.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#2a0f4d] rounded-2xl p-6 text-white">
+        <div class="w-12 h-12 rounded-xl bg-[#3b1a6b] flex items-center justify-center mb-5">
+          <img
+            src="./assets/device.png"
+            alt="Mobile Friendly"
+            class="w-6 h-6"
+          />
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">Mobile Friendly</h3>
+        <p class="text-sm text-gray-300">
+          Listen on the go with seamless mobile experience and offline downloads.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#2a0f4d] rounded-2xl p-6 text-white">
+        <div class="w-12 h-12 rounded-xl bg-[#3b1a6b] flex items-center justify-center mb-5">
+          <img
+            src="./assets/location.png"
+            alt="Global Community"
+            class="w-6 h-6"
+          />
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">Global Community</h3>
+        <p class="text-sm text-gray-300">
+          Connect with tech enthusiasts from over 120 countries worldwide.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-[#2a0f4d] rounded-2xl p-6 text-white lg:col-span-2">
+        <div class="w-12 h-12 rounded-xl bg-[#3b1a6b] flex items-center justify-center mb-5">
+          <img
+            src="/images/exclusive-interviews.png"
+            alt="Exclusive Interviews"
+            class="w-6 h-6"
+          />
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">Exclusive Interviews</h3>
+        <p class="text-sm text-gray-300">
+          Get unprecedented access to industry titans, startup founders,
+          and tech visionaries. Dive deep into their journeys, failures,
+          and success strategies.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-[#2a0f4d] rounded-2xl p-6 text-white">
+        <div class="w-12 h-12 rounded-xl bg-[#3b1a6b] flex items-center justify-center mb-5">
+          <img
+            src="./assets/resource.png"
+            alt="Rich Resources"
+            class="w-6 h-6"
+          />
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">Rich Resources</h3>
+        <p class="text-sm text-gray-300">
+          Access show notes, transcripts, and additional learning materials
+          for every episode.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 </body>
 </html>
